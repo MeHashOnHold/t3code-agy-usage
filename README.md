@@ -17,25 +17,22 @@ If your **Antigravity quota suddenly vanished from `Usage → Limits`**, **`Thre
 
 ---
 
-```text
-----------------------------------------------------------------------
-Run it yourself in a terminal / one-click Desktop shortcut
-  Run `agy-usage` manually in your own cmd/PowerShell/Terminal window
-  (or double-click a Desktop shortcut) completely outside T3 Code.
-  Safest workaround — you're just running the official CLI yourself.
---------------------------------- OR ---------------------------------
-Use the T3 Code Project Action / Skill (gray area)
-  Adds a one-click "Antigravity Usage" button in Thread details / Ctrl+K.
-  Convenient, but launching `agy -p /usage` from inside a 3rd-party app
-  is a gray area. Accounts can get flagged for even touching a 3rd party
-  app with a ten feet pole. Use at your own risk.
---------------------------------- OR ---------------------------------
-Just suck it up and use the official Antigravity app
-  Open the terrible official Antigravity desktop app/IDE (or run
-  `/usage` interactively inside `agy` itself) whenever you want to
-  check your limits. 100% official, zero risk.
-----------------------------------------------------------------------
-```
+---
+
+**Run it yourself in a terminal / one-click Desktop shortcut**
+Run `agy-usage` manually in your own cmd/PowerShell/Terminal window (or double-click a Desktop shortcut) completely outside T3 Code. Safest workaround — you're just running the official CLI yourself.
+
+--- **OR** ---
+
+**Use the T3 Code Project Action / Skill (gray area)**
+Adds a one-click **Antigravity Usage** button in **Thread details** / `Ctrl+K`. Convenient, but launching `agy -p /usage` from inside a 3rd-party app is a gray area. Accounts can get flagged for even touching a 3rd party app with a ten feet pole. Use at your own risk.
+
+--- **OR** ---
+
+**Just suck it up and use the official Antigravity app**
+Open the terrible official Antigravity desktop app/IDE (or run `/usage` interactively inside `agy` itself) whenever you want to check your limits. 100% official, zero risk.
+
+---
 
 ---
 
