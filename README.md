@@ -47,7 +47,7 @@ Set up a zero-token Antigravity usage checker for me using the official `agy` CL
 ## A couple of things to keep in mind
 
 - **Manual only:** It only runs when you click the button or run `agy-usage`—there's no background polling.
-- **Multiple Antigravity accounts in T3 Code:** T3 Code isolates each Antigravity instance in its own profile folder, while `agy` in your terminal uses your default `~/.gemini/antigravity-cli` login. If you juggle multiple accounts in T3 Code, `agy-usage` will check whichever account is signed into your default `agy` CLI (unless you pass separate `GEMINI_HOME` + `AGY_CLI_FORCE_FILE_STORAGE=1` env vars).
+- **Multiple Antigravity accounts in T3 Code:** T3 Code isolates each Antigravity instance in its own profile folder, while `agy` in your terminal uses your default `~/.gemini/antigravity-cli` login. If you juggle multiple accounts in T3 Code, `agy-usage` will check whichever account is signed into your default `agy` CLI (unless you isolate each profile with separate `USERPROFILE`/`HOME` dirs + `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1`, and `SSH_CONNECTION` on `1.5.x`).
 
 ## What's in this repo
 

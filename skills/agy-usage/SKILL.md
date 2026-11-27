@@ -14,12 +14,12 @@ Use this skill when the user wants to add the **Antigravity Usage** Project Acti
    - **macOS / Linux:** `~/.gemini/bin/agy-usage.sh` (`chmod +x`).
 2. Call `t3_project_list` (and `t3_thread_read` if needed to identify the current project) to inspect the project's existing `scripts` array.
 3. If the target project does not already have a script with `id: "agy-usage"`, call `t3_project_update` on that `projectId`, preserving all existing `scripts` and appending:
-   - **Windows:**
+   - **Windows:** (replace `<USER>` with the user's actual Windows profile path, since PowerShell does not expand `%USERPROFILE%`)
      ```json
      {
        "id": "agy-usage",
        "name": "Antigravity Usage",
-       "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.gemini\\bin\\agy-usage.ps1\"",
+       "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\<USER>\\.gemini\\bin\\agy-usage.ps1\"",
        "icon": "debug",
        "runOnWorktreeCreate": false
      }

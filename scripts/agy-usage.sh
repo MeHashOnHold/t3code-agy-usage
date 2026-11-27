@@ -26,7 +26,7 @@ for g in groups:
             reset = "Not started"
         else:
             dt = datetime.fromisoformat(rt.replace("Z", "+00:00")).astimezone()
-            reset = "Resets " + dt.strftime("%a %b %-d, %-I:%M %p")
+            reset = "Resets " + dt.strftime("%a %b %d, %I:%M %p").replace(" 0", " ")
         print(f"  {b['name']:<28} {pct:>5}% left   ({reset})")
 print()
 PY
