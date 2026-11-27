@@ -1,6 +1,6 @@
 # Antigravity Usage Check for T3 Code (`agy` Limits Workaround)
 
-A **zero-token** way to check your **Antigravity usage limits and remaining quota** after **T3 Code** (`v0.1.13+` / Nightly) removed its built-in quota display-using the official `agy` CLI instead of Google's internal APIs.
+A **zero-token** way to check your **Antigravity usage limits and remaining quota** after **T3 Code** (`v0.1.13+` / Nightly) removed its built-in quota display - using the official `agy` CLI instead of Google's internal APIs.
 
 ---
 
@@ -8,7 +8,7 @@ A **zero-token** way to check your **Antigravity usage limits and remaining quot
 
 If your **Antigravity quota suddenly vanished from `Usage → Limits`**, **`Thread details`**, or **`/usage-limits`** after updating to **T3 Code v0.1.13** (or Nightly `2026-11-25+`), nothing is broken on your end.
 
-- **What happened:** In PR [`pingdotgg/t3code#43026`](https://github.com/pingdotgg/t3code/pull/43026), T3 Code removed its built-in Antigravity quota check because it was hitting Google's internal `cloudcode-pa.googleapis.com/v1internal` APIs with a spoofed User-Agent-which Google warned could get accounts flagged.
+- **What happened:** In PR [`pingdotgg/t3code#43026`](https://github.com/pingdotgg/t3code/pull/43026), T3 Code removed its built-in Antigravity quota check because it was hitting Google's internal `cloudcode-pa.googleapis.com/v1internal` APIs with a spoofed User-Agent - which Google warned could get accounts flagged.
 - **How this works instead:** On `agy >= 1.1.11`, `agy -p /usage --output-format json --print-timeout 20s` asks the **official `agy` CLI** directly. It returns your 5-hour and weekly quota buckets (`gemini-5h`, `gemini-weekly`, `3p-5h`, `3p-weekly`) and spends **0 tokens / 0 turns** (`num_turns: 0`).
 - **Temporary fix:** Once Antigravity officially exposes quota info over **ACP (Agent Client Protocol)** and T3 Code brings it back natively, you won't need this workaround anymore.
 
@@ -45,7 +45,7 @@ Open the terrible official Antigravity desktop app/IDE (or run `/usage` interact
    ```bat
    powershell -NoExit -NoProfile -ExecutionPolicy Bypass -File "%USERPROFILE%\.gemini\bin\agy-usage.ps1"
    ```
-   Double-click it anytime-stays completely outside T3 Code.
+   Double-click it anytime - stays completely outside T3 Code.
 
 ---
 
