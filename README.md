@@ -1,6 +1,6 @@
 # Antigravity Usage Check for T3 Code (`agy` Limits Workaround)
 
-A **zero-token** way to check your **Antigravity usage limits and remaining quota** after **T3 Code** (`v0.1.13+` / Nightly) removed its built-in quota display - using the official `agy` CLI instead of Google's internal APIs.
+A **zero-token** way to check your **Antigravity usage limits and remaining quota** after **T3 Code** (`v0.1.13+` / Nightly) removed its built-in quota display - using the official `agy` CLI instead of Google's internal APIs. 
 
 ---
 
